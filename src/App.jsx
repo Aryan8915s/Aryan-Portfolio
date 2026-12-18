@@ -36,7 +36,7 @@ export default function App() {
     <div className="min-h-screen bg-ink-950 text-zinc-200">
       <a
         href="#projects"
-        className="sr-only z-[60] rounded-lg bg-accent px-4 py-2 font-mono text-sm font-semibold text-ink-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="sr-only z-60 rounded-lg bg-accent px-4 py-2 font-mono text-sm font-semibold text-ink-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
         Skip to projects
       </a>
