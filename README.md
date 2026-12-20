@@ -2,7 +2,7 @@
 
 Personal developer portfolio — a single-page React site with a subtle terminal-inspired dark theme.
 
-**Live:** _add your Vercel URL here after deploying_  
+**Live:** https://aryanbarnwal.vercel.app/  
 **Stack:** React 19 · Vite 8 · Tailwind CSS 4
 
 ## Sections
@@ -47,7 +47,7 @@ npm run lint      # eslint
 4. Framework preset: **Vite** · Build command: `npm run build` · Output directory: `dist`.
 5. Deploy — you get `https://<project-name>.vercel.app`.
 
-After deploying, update the `og:image` and `twitter:image` URLs in `index.html` to the full deployed URL (e.g. `https://aryan-portfolio.vercel.app/projects/ems-admin-dashboard.png`) so social previews work everywhere.
+The live site is deployed at `https://aryanbarnwal.vercel.app/`, and the `og:image` / `twitter:image` / `og:url` tags in `index.html` already point to that domain. If you ever change the project name, update those absolute URLs to match.
 
 ## Project structure
 
