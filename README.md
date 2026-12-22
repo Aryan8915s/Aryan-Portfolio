@@ -1,75 +1,51 @@
-# Aryan Kumar Barnwal — Portfolio
+<div align="center">
 
-Personal developer portfolio — a single-page React site with a subtle terminal-inspired dark theme.
+# Hi, I'm Aryan Kumar Barnwal
 
-**Live:** https://aryanbarnwal.vercel.app/  
-**Stack:** React 19 · Vite 8 · Tailwind CSS 4
+### Frontend Developer · React & Tailwind · Currently learning full-stack
 
-## Sections
+[![Portfolio](https://img.shields.io/badge/Portfolio-aryanbarnwal.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aryanbarnwal.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aryan_Kumar_Barnwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-kumar-barnwal-09336a3b6/)
+[![Email](https://img.shields.io/badge/Email-erbarnwal.work@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erbarnwal.work@gmail.com)
 
-- **Hero** — intro, availability status, resume download, social links, terminal-style summary
-- **Projects** — flagship Employee Management System with a 3-screenshot gallery, plus Notes App, React Gallery and an AI Chatbot
-- **Skills** — frontend, tools & workflow, Python & AI
-- **About** — short bio, education and what I'm looking for
-- **Contact** — email, copy-email button, phone, GitHub and LinkedIn
+</div>
 
-## Features
+---
 
-- Responsive mobile-first layout with a mobile nav menu
-- Scroll-reveal animations (respects `prefers-reduced-motion`)
-- Accessible semantic markup, skip link and focus styles
-- Terminal-style hero with staggered line animation
-- Open Graph / Twitter meta tags for clean link previews
-- Resume served from `/resume.pdf`
-- Small JS bundle (React + Tailwind only, no extra UI libraries)
+## About me
 
-## Run locally
+Final-year **B.Tech Computer Science** student (2023–2027) from Pathankot, Punjab, India.
+I build web interfaces with **React and Tailwind CSS**, and I'm currently adding a real backend to my main project.
 
-```bash
-npm install
-npm run dev       # start dev server
-npm run build     # production build -> dist/
-npm run preview   # preview the production build
-npm run lint      # eslint
-```
+- 🔭 **Currently working on:** rebuilding my Employee Management System with a real backend — Express, JWT authentication and a database (in progress)
+- 🌱 **Learning:** Node.js, Express, SQL, and DSA fundamentals
+- 🎯 **Looking for:** a 6-month internship (Jan–Jun 2027) — frontend or full-stack
+- 📫 **Reach me:** erbarnwal.work@gmail.com
 
-## Deploy to Vercel
+---
 
-1. Create a new repository on GitHub (e.g. `portfolio`) — **don't** initialise it with a README.
-2. Push this project:
+## Featured Projects
 
-   ```bash
-   git remote add origin https://github.com/Aryan8915s/portfolio.git
-   git push -u origin main
-   ```
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **EMS — Employee Management System** | Role-based login for Admin and Employee, task creation and assignment, status tracking (New / Active / Completed / Failed), live analytics. Currently runs on localStorage; backend rebuild in progress. | React 19, Vite, Tailwind CSS, Context API | [Live](https://ems-0dda.onrender.com) · [Code](https://github.com/Aryan8915s/EMS) |
+| **Personal Portfolio** | Single-page developer portfolio with a terminal-inspired dark theme, projects, skills and contact form. | React 19, Vite, Tailwind CSS | [Live](https://aryanbarnwal.vercel.app) · [Code](https://github.com/Aryan8915s/Aryan-Portfolio) |
+| **Notes App** | Responsive notes management web app — create and organize notes in a clean interface. | React, Tailwind CSS | [Code](https://github.com/Aryan8915s/notes-app) |
+| **React Gallery** | Responsive image gallery for browsing images. | React | [Code](https://github.com/Aryan8915s/react-gallery) |
 
-3. Go to [vercel.com](https://vercel.com) → **Add New → Project** → import the repo.
-4. Framework preset: **Vite** · Build command: `npm run build` · Output directory: `dist`.
-5. Deploy — you get `https://<project-name>.vercel.app`.
+---
 
-The live site is deployed at `https://aryanbarnwal.vercel.app/`, and the `og:image` / `twitter:image` / `og:url` tags in `index.html` already point to that domain. If you ever change the project name, update those absolute URLs to match.
+## Tech I work with
 
-## Project structure
+**Frontend:** React · JavaScript (ES6+) · Tailwind CSS · HTML · CSS
+**Tools:** Vite · Git · GitHub · VS Code
+**Learning now:** Node.js · Express · SQL
+**Other exposure:** Python · Flask
 
-```
-portfolio/
-├─ public/
-│  ├─ favicon.svg
-│  ├─ resume.pdf
-│  └─ projects/            # EMS screenshots
-├─ src/
-│  ├─ components/          # Header, Hero, Terminal, Projects, Skills, About, Contact, Footer, Icons
-│  ├─ data.js              # all profile, project and skill content (edit here)
-│  ├─ App.jsx
-│  ├─ index.css
-│  └─ main.jsx
-└─ index.html              # meta tags, fonts, title
-```
+---
 
-All text content lives in `src/data.js` — update that file to change project descriptions, links or skills.
+## Let's talk
 
-## Contact
+I'm open to internship opportunities and collaborations.
 
-- GitHub: [Aryan8915s](https://github.com/Aryan8915s)
-- LinkedIn: [aryan-kumar-barnwal-09336a3b6](https://www.linkedin.com/in/aryan-kumar-barnwal-09336a3b6/)
-- Email: erbarnwal.work@gmail.com
+📧 **erbarnwal.work@gmail.com** · 💼 [LinkedIn](https://www.linkedin.com/in/aryan-kumar-barnwal-09336a3b6/) · 🌐 [Portfolio](https://aryanbarnwal.vercel.app)
