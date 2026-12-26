@@ -82,8 +82,9 @@ export const otherProjects = [
     description:
       'A conversational AI chatbot built with LangChain and a locally hosted LLM through Ollama, wrapped in an interactive Streamlit interface.',
     tech: ['Python', 'LangChain', 'Ollama', 'Streamlit'],
-    note: 'Local project',
-    links: [],
+    links: [
+      { label: 'Source code', href: 'https://github.com/Aryan8915s/ChatBot' },
+    ],
   },
 ]
 
