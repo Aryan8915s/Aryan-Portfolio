@@ -7,6 +7,7 @@ import {
   ExternalLink,
   FolderIcon,
   GitHubIcon,
+  StreamlitIcon,
 } from './Icons'
 
 export default function Projects() {
@@ -164,10 +165,14 @@ export default function Projects() {
                     href={project.links[0].href}
                     target="_blank"
                     rel="noreferrer"
-                    aria-label={`${project.title} source code on GitHub`}
+                    aria-label={`Open ${project.title}`}
                     className="rounded-md p-1.5 text-zinc-500 transition hover:bg-ink-800 hover:text-accent"
                   >
-                    <ArrowUpRight className="h-4 w-4" />
+                    {project.links[0].icon === 'streamlit' ?(
+                      <StreamlitIcon className='h-4 w-4'/>
+                    ) :(
+                      <ArrowUpRight className="h-4 w-4" />
+                    )}
                   </a>
                 )}
               </div>
@@ -200,7 +205,11 @@ export default function Projects() {
                       rel="noreferrer"
                       className="inline-flex items-center gap-1.5 font-mono text-xs text-zinc-300 transition hover:text-accent"
                     >
-                      <GitHubIcon className="h-3.5 w-3.5" />
+                      {link.icon === 'streamlit' ? (
+                        <StreamlitIcon className='h-3.5 w-3.5 text-[#FF4B4B]'/>
+                      ) : (
+                        <GitHubIcon className="h-3.5 w-3.5" />
+                      )}
                       {link.label}
                     </a>
                   ))}
