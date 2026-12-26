@@ -60,6 +60,17 @@ export const ems = {
 
 export const otherProjects = [
   {
+    title: 'AI Chatbot',
+    description:
+      'A conversational AI chatbot built with LangChain and a locally hosted LLM through Ollama, wrapped in an interactive Streamlit interface.',
+    tech: ['Python', 'LangChain', 'Ollama', 'Streamlit'],
+    links: [
+      { label: 'Live Demo', href: 'https://chatbot-rocketbot.streamlit.app/' },
+      { label: 'Source code', href: 'https://github.com/Aryan8915s/ChatBot' },
+
+    ],
+  },
+  {
     title: 'Notes App',
     description:
       'A responsive note-taking app with a split-screen layout. Add notes with a title and details, view them as cards, and delete notes — built with React state and Tailwind CSS.',
@@ -76,16 +87,7 @@ export const otherProjects = [
     links: [
       { label: 'Source code', href: 'https://github.com/Aryan8915s/react-gallery' },
     ],
-  },
-  {
-    title: 'AI Chatbot',
-    description:
-      'A conversational AI chatbot built with LangChain and a locally hosted LLM through Ollama, wrapped in an interactive Streamlit interface.',
-    tech: ['Python', 'LangChain', 'Ollama', 'Streamlit'],
-    links: [
-      { label: 'Source code', href: 'https://github.com/Aryan8915s/ChatBot' },
-    ],
-  },
+  }
 ]
 
 export const skillGroups = [
