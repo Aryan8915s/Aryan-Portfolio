@@ -108,7 +108,7 @@ export default function Projects() {
                   alt={shot.alt}
                   loading="lazy"
                   decoding="async"
-                  className="aspect-[4/3] w-full object-cover object-top"
+                  className="aspect-4/3 w-full object-cover object-top"
                 />
               </div>
 
@@ -131,7 +131,7 @@ export default function Projects() {
                       alt=""
                       loading="lazy"
                       decoding="async"
-                      className="aspect-[4/3] w-full object-cover object-top"
+                      className="aspect-4/3 w-full object-cover object-top"
                     />
                     <span className="sr-only">{item.label}</span>
                   </button>
