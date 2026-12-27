@@ -16,8 +16,8 @@ const lines = [
     cmd: 'ls projects/',
     out: (
       <span className="text-zinc-300">
-        <span className="text-accent-2">ems/</span> notes-app/ react-gallery/ ai-chatbot/
-      </span>
+        <span className="text-accent-2">ems/</span> ai-chatbot/ notes-app/ react-gallery/
+        </span>
     ),
   },
   {
