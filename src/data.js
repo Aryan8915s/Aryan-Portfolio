@@ -62,7 +62,7 @@ export const otherProjects = [
   {
     title: 'AI Chatbot',
     description:
-      'A conversational AI chatbot built with LangChain and a locally hosted LLM through Ollama, wrapped in an interactive Streamlit interface.',
+      'RocketBot is a conversational AI chatbot built with Python, LangChain, OpenRouter and Streamlit. It keeps session-based conversation history and returns real-time AI-generated replies through a clean, interactive chat interface.',
     tech: ['Python', 'LangChain', 'OpenRouter', 'Streamlit'],
     links: [
       { label: 'Live Demo', href: 'https://chatbot-rocketbot.streamlit.app/',icon:'streamlit' },
@@ -113,6 +113,6 @@ export const skillGroups = [
   {
     title: 'Python & AI',
     accent: 'from-violet-400 to-fuchsia-400',
-    skills: ['Python', 'LangChain', 'Ollama', 'Streamlit'],
+    skills: ['Python', 'LangChain', 'OpenRouter', 'Streamlit'],
   },
 ]
