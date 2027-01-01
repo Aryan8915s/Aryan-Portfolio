@@ -1,6 +1,7 @@
 export const profile = {
   name: 'Aryan Kumar Barnwal',
   firstName: 'Aryan',
+  profileName: 'Mr. ARB',
   role: 'Frontend Developer',
   batch: "B.Tech CSE '27",
   location: 'Pathankot, Punjab, India',
