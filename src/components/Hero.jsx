@@ -10,7 +10,7 @@ import {
 
 const stats = [
   { value: '4+', label: 'projects built' },
-  { value: '1', label: 'live app deployed' },
+  { value: '2', label: 'live app deployed' },
   { value: '2027', label: "B.Tech CSE batch" },
   { value: 'Pathankot', label: 'Punjab, India' },
 ]
